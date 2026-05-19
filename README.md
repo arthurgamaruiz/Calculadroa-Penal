@@ -148,8 +148,8 @@ O sistema está dividido em módulos responsáveis por:
 
 | Nome | GitHub |
 |---|---|
-| Arthur Gama Ruiz | [Github](https://github.com/arthurgamaruiz) 
-| Enzo Oliveira D'Onofrio | [Github](https://github.com/EnzoDOnofrio)
+| Arthur Gama Ruiz | [GitHub](https://github.com/arthurgamaruiz) 
+| Enzo Oliveira D'Onofrio | [GitHub](https://github.com/EnzoDOnofrio)
 | Marcus Miyamoto | [GutHub](https://github.com/marcusmmqm)
 
 ---
