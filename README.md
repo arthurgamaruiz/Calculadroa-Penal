@@ -108,17 +108,40 @@ Após o cálculo, o sistema apresenta:
 O sistema está dividido em módulos responsáveis por:
 
 ```text
-📦 src
- ┣ 📂 model
- ┃ ┗ Classes de domínio
- ┣ 📂 service
- ┃ ┗ Regras de negócio e cálculos
- ┣ 📂 utils
- ┃ ┗ Funções auxiliares
- ┣ 📂 ui
- ┃ ┗ Interface do usuário
- ┗ 📂 validation
-   ┗ Validação de dados
+📦 app
+ ┣ 📂 manifests
+ ┃ ┗ AndroidManifest.xml
+ ┣ 📂 kotlin+java
+ ┃ ┣ 📂 com.projeto.calculadorapenal
+ ┃ ┃ ┣ 📂 models
+ ┃ ┃ ┃ ┣ 📄 PenaData.kt
+ ┃ ┃ ┃ ┣ 📄 Regime.kt
+ ┃ ┃ ┃ ┣ 📄 ResultadoCalculo.kt
+ ┃ ┃ ┃ ┗ 📄 TipoCrime.kt
+ ┃ ┃ ┣ 📂 service
+ ┃ ┃ ┃ ┗ 📄 CalculadoraPenalService.kt
+ ┃ ┃ ┣ 📂 ui
+ ┃ ┃ ┃ ┣ 📄 MainActivity.kt
+ ┃ ┃ ┃ ┣ 📄 CalculatorActivity.kt
+ ┃ ┃ ┃ ┗ 📄 ContactActivity.kt
+ ┃ ┃ ┗ 📂 utils
+ ┃ ┃   ┗ 📄 DateUtils.kt
+ ┃ ┣ 📂 com.projeto.calculadorapenal (androidTest)
+ ┃ ┃ ┗ 📄 ExampleInstrumentedTest.kt
+ ┃ ┗ 📂 com.projeto.calculadorapenal (test)
+ ┃   ┗ 📄 ExampleUnitTest.kt
+ ┣ 📂 res
+ ┃ ┣ 📂 drawable
+ ┃ ┣ 📂 layout
+ ┃ ┃ ┣ 📄 activity_main.xml
+ ┃ ┃ ┣ 📄 activity_calculator.xml
+ ┃ ┃ ┗ 📄 activity_contact.xml
+ ┃ ┣ 📂 mipmap
+ ┃ ┣ 📂 values
+ ┃ ┃ ┣ 📂 themes
+ ┃ ┃ ┃ ┣ 📄 colors.xml
+ ┃ ┃ ┃ ┗ 📄strings.xml
+ ┃ ┗ 📂 xml
 ````
 
 ## 👨‍💻 Integrantes do Grupo
@@ -127,7 +150,7 @@ O sistema está dividido em módulos responsáveis por:
 |---|---|
 | Arthur Gama Ruiz | [Github](https://github.com/arthurgamaruiz) 
 | Enzo Oliveira D'Onofrio | [Github](https://github.com/EnzoDOnofrio)
-| Marcus Miyamoto | https://github.com/ 
+| Marcus Miyamoto | [GutHub](https://github.com/marcusmmqm)
 
 ---
 
