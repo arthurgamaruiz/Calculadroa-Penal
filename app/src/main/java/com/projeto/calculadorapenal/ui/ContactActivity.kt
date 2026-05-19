@@ -24,7 +24,7 @@ class ContactActivity : AppCompatActivity() {
             val intent = Intent(
                 Intent.ACTION_VIEW,
                 Uri.parse(
-                    "https://wa.me/5511999999999"
+                    "https://wa.me/5511989498044"
                 )
             )
 

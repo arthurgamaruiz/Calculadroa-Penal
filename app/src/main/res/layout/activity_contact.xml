@@ -15,13 +15,13 @@
         android:layout_height="wrap_content"/>
 
     <TextView
-        android:text="Telefone: (11) 99999-9999"
+        android:text="Telefone: (11) 98949-8044"
         android:layout_marginTop="16dp"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"/>
 
     <TextView
-        android:text="Email: contato@escritorio.com"
+        android:text="Email: contato@cespedeslourencoadvogados.com"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"/>
 
