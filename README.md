@@ -4,11 +4,19 @@ Aplicação desenvolvida em Kotlin com o objetivo de estimar prazos relacionados
 
 ---
 
-## 📌 Sobre o Projeto
+
+## 📌 Descrição Geral do Projeto
 
 O sistema foi desenvolvido como parte do projeto de extensão da disciplina **Desenvolvimento de Aplicativos com a Linguagem Kotlin** do Instituto Mauá de Tecnologia.
 
 A proposta busca aproximar a tecnologia da sociedade por meio de uma ferramenta acessível e educativa, auxiliando familiares de apenados, estudantes de Direito e cidadãos leigos a compreenderem melhor os cálculos relacionados à execução penal.
+
+A aplicação permite estimar:
+
+- Progressão de regime;
+- Livramento condicional;
+- Datas previstas para benefícios penais;
+- Aplicação automática das frações previstas na legislação brasileira.
 
 ---
 
@@ -150,7 +158,34 @@ O sistema está dividido em módulos responsáveis por:
 |---|---|
 | Arthur Gama Ruiz | [GitHub](https://github.com/arthurgamaruiz) 
 | Enzo Oliveira D'Onofrio | [GitHub](https://github.com/EnzoDOnofrio)
-| Marcus Miyamoto | [GutHub](https://github.com/marcusmmqm)
+| Marcus Miyamoto | [GitHub](https://github.com/marcusmmqm)
+
+---
+
+# 🏗️ Arquitetura do Sistema
+
+O projeto segue uma arquitetura modular simples, separando:
+
+- Interface gráfica (UI);
+- Modelos de dados;
+- Serviços de cálculo;
+- Utilitários auxiliares.
+
+---
+
+Usuário
+   ↓
+Inserção dos Dados
+   ↓
+Validação das Informações
+   ↓
+Processamento das Regras Jurídicas
+   ↓
+Cálculo das Frações Penais
+   ↓
+Manipulação de Datas
+   ↓
+Exibição dos Resultados
 
 ---
 
@@ -169,3 +204,5 @@ O objetivo da parceria é transformar a aplicação em uma ferramenta de apoio �
 
 📞 Contato da empresa parceira:  
 **+55 11 98949-8044**
+
+---
