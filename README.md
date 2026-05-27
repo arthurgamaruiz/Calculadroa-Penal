@@ -4,6 +4,15 @@ Aplicação desenvolvida em Kotlin com o objetivo de estimar prazos relacionados
 
 ---
 
+# 📹 Vídeo de Demonstração
+
+## 🎬 Preview do Projeto
+
+[Vídeo](video/demonstracao.mp4)
+
+
+---
+
 
 ## 📌 Descrição Geral do Projeto
 
